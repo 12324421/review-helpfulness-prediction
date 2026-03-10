@@ -1,0 +1,5 @@
+Scenario,MAE,MSE,Spearman,NDCG@5
+Fast (in-domain),0.5223,0.4257,0.3756,0.7924
+Fast→Stable (transfer),0.4716,0.3422,0.3737,0.7655
+Stable (in-domain),0.4604,0.3414,0.3861,0.77
+Stable→Fast (transfer),0.5294,0.4556,0.3479,0.7827

@@ -1,0 +1,9 @@
+{
+  "total_rows_sampled": 500000,
+  "zero_useful_ratio": 0.547,
+  "mean_useful": 1.2169,
+  "median_useful": 0.0,
+  "mean_label": 0.499,
+  "weekend_mean_label": 0.4543,
+  "weekday_mean_label": 0.5197
+}

@@ -1,0 +1,3 @@
+Protocol,MAE,MSE,Spearman,NDCG@5
+Random Split,0.4732,0.3566,0.3786,0.7728
+Temporal Split,0.4562,0.3173,0.243,0.6691

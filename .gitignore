@@ -1,0 +1,23 @@
+# Large data files
+review_features.csv
+*.csv
+!outputs/exp*/exp*.csv
+
+# NumPy arrays (large)
+outputs/dataset/
+
+# Model checkpoints
+outputs/checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
